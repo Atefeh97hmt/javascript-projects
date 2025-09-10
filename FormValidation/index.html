@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Registration Form</title>
+<link rel="stylesheet" href="/FormValidation/style.css">
+</head>
+<body>
+  <form id="registrationForm" onsubmit="return validateForm()">
+    <h2>Sign Up</h2>
+    <input type="text" id="username" placeholder="Username">
+    <div id="usernameError" class="error"></div>
+
+    <input type="email" id="email" placeholder="Email">
+    <div id="emailError" class="error"></div>
+
+    <input type="password" id="password" placeholder="Password">
+    <div id="passwordError" class="error"></div>
+
+    <button type="submit">Register</button>
+    <div id="successMsg" class="success"></div>
+  </form>
+
+  <script src="/FormValidation/script.js"></script>
+</body>
+</html>
